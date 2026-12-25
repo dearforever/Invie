@@ -73,7 +73,8 @@ section h2{font:400 clamp(2.3rem,9vw,3.1rem)/1.15 var(--script);color:var(--cham
 .med{position:absolute;top:44%;width:54px;height:84px;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);background:radial-gradient(circle at 50% 50%,#b3263a 0,#6d0f1f 55%,#3a0610);z-index:2}
 .med.l{left:-27px}.med.r{right:-27px}
 .cap{position:absolute;left:0;right:0;top:40%;z-index:3;display:flex;flex-direction:column;align-items:center;gap:6px;transition:opacity .4s}
-.cap .mono{font:400 2.8rem/1 var(--script);color:#7a1a2a}
+.cap .mono{font:400 2.8rem/1.1 var(--script);color:#7a1a2a;white-space:nowrap;text-align:center}
+.cap .mono .cap-a{font-size:.92em;margin-right:0}
 .tap{background:none;border:0;cursor:pointer;padding:14px 22px;min-height:48px;color:#6b4a1a;font:600 .84rem var(--label);letter-spacing:.3em}
 .tap::before,.tap::after{content:"";display:block;width:95px;height:1px;margin:6px auto;background:#9a7330}
 #ent.go .cap{opacity:0}
@@ -189,7 +190,7 @@ select option{background:#2a0710;color:var(--text)}
   <div class="envb"></div>
   <div class="flapw"><div class="flap"></div><span class="med l"></span><span class="med r"></span></div>
   <div class="cap">
-    <div class="mono" id="mono">B &amp; <em class="cap-a">A</em></div>
+    <div class="mono" id="mono">B&nbsp;&amp;&nbsp;<em class="cap-a">A</em></div>
     <button id="open" class="tap" type="button"><span class="pulse">TAP TO OPEN</span></button>
   </div>
 </div>
